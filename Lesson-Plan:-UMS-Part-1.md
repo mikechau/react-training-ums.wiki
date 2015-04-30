@@ -1,5 +1,3 @@
-# Lesson Plan: Thursday, April 30, 2015
-
 ## Getting Started
 - Get local development setup
   - `git clone git@github.com:mikechau/react-training-ums.git`
