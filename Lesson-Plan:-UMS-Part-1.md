@@ -4,7 +4,7 @@
   - `cd react-training-ums && npm install`
 - Start Server
   - `npm run server`
-  - http://localhost:9999
+  - [http://localhost:9999](http://localhost:9999)
 
 ## Review
 - package.json
