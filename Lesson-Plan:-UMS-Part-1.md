@@ -56,7 +56,7 @@ Examples:
 
 #### App > HomePage > View (Nested root)
 
-```
+```js
 <Route name='app' handler={App} path={`${ROOT_PATH}/?`}>
   <Route handler={HomePage}>
     <DefaultRoute
@@ -79,7 +79,7 @@ Examples:
 ```
 
 #### App > ProfilesRoot (No Handler) > Profiles (Index) / Profile (Show)
-```
+```js
 <Route
   name='profile'
   path=':username/?'
