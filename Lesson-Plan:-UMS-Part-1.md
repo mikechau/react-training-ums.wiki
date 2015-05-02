@@ -94,3 +94,23 @@ Examples:
   <Redirect from='edit/?' to='settings' />
 </Route>
 ```
+
+---
+
+## Assignment:
+
+1. Fork the repo
+2. Start building the initial application layout (navbar and home page).
+   - Nav bar should have a brand, call it 'UMS'
+   - Nav bar should have 3 links next to the brand:
+     - Home
+     - Users
+     - My Profile
+3. Try to use some [react-bootstrap](http://react-bootstrap.github.io/components.html)
+4. Add react-router handlers for `NotFoundRoute` (create a custom 404 page).
+
+### Reading:
+
+1. [react-router](http://rackt.github.io/react-router/#Router Overview)
+2. [react-bootstrap](http://react-bootstrap.github.io/components.html)
+3. [react-router-bootstrap](https://github.com/mtscout6/react-router-bootstrap)
